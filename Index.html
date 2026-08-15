@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mishra Ji | Personal Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+header{
+    background:#111827;
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    background:linear-gradient(135deg,#dbeafe,#ffffff);
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#2563eb;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:13px 25px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+section{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:35px;
+}
+
+.about{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:280px;
+    border-radius:12px;
+    box-shadow:0 5px 20px #0001;
+    text-align:center;
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:12px;
+}
+
+.contact{
+    text-align:center;
+    background:#111827;
+    color:white;
+}
+
+.contact p{
+    margin:12px;
+}
+
+footer{
+    background:#080d16;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:700px){
+    header{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    nav a{
+        margin:5px;
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mishra Ji</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero" id="home">
+    <div>
+        <h1>Hello, I'm <span>Mishra Ji</span></h1>
+
+        <p>Welcome to my personal website</p>
+
+        <a href="#about" class="btn">Know More</a>
+    </div>
+</section>
+
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+        <p>
+            Hello! My name is Mishra Ji.
+            Welcome to my personal portfolio website.
+            Here you can learn about me, my education,
+            skills and projects.
+        </p>
+    </div>
+</section>
+
+
+<section id="skills">
+    <h2 class="title">My Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💻 Computer</h3>
+            <p>Computer and technology knowledge.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Web Design</h3>
+            <p>Learning HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 MS Office</h3>
+            <p>Basic knowledge of office applications.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="education">
+    <h2 class="title">Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>12th</h3>
+            <p>Higher Secondary Education</p>
+        </div>
+
+        <div class="card">
+            <h3>Graduation</h3>
+            <p>Currently pursuing graduation.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contact" class="contact">
+    <h2 class="title">Contact Me</h2>
+
+    <p>📧 Email: yourname@gmail.com</p>
+    <p>📱 Phone: +91 XXXXX XXXXX</p>
+
+</section>
+
+
+<footer>
+    <p>© 2026 Mishra Ji. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
